@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+/*":root"'s*/
+body.cinnamon-rolls {
+  --body: hsl(35, 64%, 85%);
+  --main: hsl(350, 51%, 32%);
+  --mainShadow: hsl(30, 35%, 64%);
+  --accent: hsl(0, 0%, 20%);
+  --accentLight: hsl(0, 0%, 93%);
+  --imageURL: url('https://www.thespruceeats.com/thmb/MzNpzShEchP_I0e97pLmpmOvanY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/quick-cinnamon-rolls-3053776-81543bd7548c4b7fa95b8c51aaec316d.jpg');
+  --backgroundPosition: 0rem -.75rem;
+}
+body.lemonade{
+  --body: hsl(59, 77%, 85%);
+  --main: hsl(45, 98%, 38%);
+  --mainShadow: hsl(45, 90%, 68%);
+  --accent: hsl(152, 100%, 29%);
+  --accentLight: hsl(121, 100%, 92%);
+  --imageURL: url('https://static.vecteezy.com/system/resources/previews/033/082/134/non_2x/lemonade-with-ice-and-lemon-slices-on-wooden-table-on-natural-background-quench-your-thirst-with-a-revitalizing-lemon-ice-refresher-a-perfect-summer-drink-in-a-tall-glass-ai-generated-free-photo.jpg');
+  --backgroundPosition: 0rem -4rem;
+}
+body.chocolate-chip-cookies{
+  --body: hsl(200, 70%, 80%);
+  --main: hsl(220, 100%, 28%);
+  --mainShadow: hsl(220, 80%, 68%);
+  --accent: hsl(25, 54%, 25%);
+  --accentLight: hsl(36, 59%, 88%);
+  --imageURL: url('https://blog.evolv.ai/hubfs/Blog%20Images/Featured%20Image/Improve-the-start-of-the-customer-journey-without-cookies_featured.jpg');
+  --backgroundPosition: 0;
+}
+body.muffins{
+  --body: hsl(249, 70%, 82%);
+  --main:	hsl(249, 70%, 22%);
+  --mainShadow: hsl(249, 70%, 62%);
+  --accent: hsl(38, 100%, 35%);
+  --accentLight: hsl(38, 100%, 93%);
+  --imageURL: url('https://st2.depositphotos.com/4278641/8069/i/450/depositphotos_80699398-stock-photo-tasty-blueberry-muffins.jpg');
+  --backgroundPosition: 0rem -4rem;
+}
+body.sweet-braided-bread{
+  --body: hsl(16, 100%, 83%);
+  --main:	hsl(16, 100%, 46%);
+  --mainShadow: hsl(16, 100%, 56%);
+  --accent: hsl(170, 70%, 25%);
+  --accentLight: hsl(171, 59%, 89%);
+  --imageURL: url('https://butterwithasideofbread.com/wp-content/uploads/2020/02/Braided-Sweet-Bread.IMG_5721-2.jpg');
+  --backgroundPosition: 0rem -4rem;
+}
+body.teriyaki-sauce{
+  --body:	hsl(130, 52%, 85%);
+  --main:	hsl(130, 52%, 45%);
+  --mainShadow: hsl(130, 52%, 35%);
+  --accent: hsl(20, 100%, 30%);
+  --accentLight: hsl(20, 100%, 94%);
+  --imageURL: url('https://aplantifulpath.com/wp-content/uploads/2023/03/teriyaki-sauce-square-1024x1024.jpg');
+  --backgroundPosition: 0rem -4rem;
+}
+body.pretzel-bites{
+  --body:	hsl(37, 100%, 86%);
+  --main:	hsl(37, 100%, 42%);
+  --mainShadow: hsl(37, 100%, 36%);
+  --accent:	hsl(207, 79%, 48%);
+  --accentLight: hsl(207, 79%, 92%);
+  --imageURL: url('https://www.modernhoney.com/wp-content/uploads/2020/05/Homemade-Soft-Pretzel-Bites-5-scaled.jpg');
+  --backgroundPosition: center;
+}
+body.lamingtons{
+  --body:	hsl(130, 0%, 65%);
+  --main:	hsl(130, 0%, 25%);
+  --mainShadow: hsl(130, 0%, 25%);
+  --accent: hsl(40, 100%, 30%);
+  --accentLight: hsl(40, 100%, 94%);
+  --imageURL: url('https://www.thespruceeats.com/thmb/izFpGQ62Wiv6fmIJkXVtNNgAUnk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SES-lamington-cake-recipe-256086-b7ee6d18303c423db87bf0752419de02.jpg');
+  --backgroundPosition: 0rem -4rem;
+}
+body.pizza-dough{
+  --body:	hsl(0, 100%, 80%);
+  --main:	hsl(0, 100%, 40%);
+  --mainShadow: hsl(0, 100%, 30%);
+  --accent: hsl(115, 89%, 28%);
+  --accentLight:	hsl(110, 89%, 88%);
+  --imageURL: url('https://media.istockphoto.com/id/521403691/photo/hot-homemade-pepperoni-pizza.jpg?s=612x612&w=0&k=20&c=PaISuuHcJWTEVoDKNnxaHy7L2BTUkyYZ06hYgzXmTbo=');
+  --backgroundPosition: center;
+}
+body.blinchiki{
+  --body:	hsl(320, 100%, 80%);
+  --main:	hsl(320, 100%, 40%);
+  --mainShadow: hsl(320, 100%, 30%);
+  --accent: hsl(165, 89%, 28%);
+  --accentLight: hsl(165, 89%, 88%);
+  --imageURL: url('https://media.istockphoto.com/id/1360129626/photo/stack-of-freshly-baked-pancakes-with-butter-honey-and-jam.jpg?s=612x612&w=0&k=20&c=Z06RJigxyFpw_mNbFY8Y9GSBx85niBjoi7yjRLWek9I=');
+  --backgroundPosition: 0 -8rem;
+}
+body.rice-krispie-treats{
+  --body:	hsl(190, 90%, 80%);
+  --main:	hsl(190, 90%, 40%);
+  --mainShadow: hsl(190, 90%, 30%);
+  --accent: hsl(30, 89%, 28%);
+  --accentLight: hsl(30, 89%, 90%);
+  --imageURL: url('https://media.istockphoto.com/id/1166470729/photo/rice-crispy-treats.jpg?s=612x612&w=0&k=20&c=EFIa3MHfBAvbX6Eis1ABumosrr2ecVEnTJHQ-CTwc5U=');
+  --backgroundPosition: 0 -7rem;
+}
+body.sufganiyot{
+  --body: hsl(332, 63%, 70%);
+  --main: hsl(332, 63%, 40%);
+  --mainShadow: hsl(332, 63%, 60%);
+  --accent: hsl(84, 63%, 40%);
+  --accentLight: hsl(84, 63%, 85%);
+  --imageURL: url('https://richanddelish.com/wp-content/uploads/2022/02/sufganiyot-jelly-filled-donuts-2.jpg');
+  --backgroundPosition: 0 -8rem;
+}
+
+/*Set up*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", system-ui;
+}
+.color{
+  color: var(--main);
+  font-weight: 600;
+}
+body{
+  background-color: var(--body);
+}
+/*Bar*/
+.bar{
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  padding: .5rem;
+  position: sticky;
+  top: 0;
+  outline: 5px solid var(--main);
+}
+.name{
+  display: flex;
+  gap: 1rem;
+}
+header{
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--main);
+}
+ion-icon{
+  font-size: 2.5rem;
+  color: var(--main);
+  transition: opacity 200ms ease-out;
+}
+.bar ion-icon:hover{
+  opacity: .6;
+  cursor: pointer;
+  transition: opacity 200ms ease-out;
+}
+.bar a{
+  text-decoration: none;
+}
+.name:hover ion-icon, .name:hover header{
+  color: var(--main);
+  opacity: .7;
+  cursor: pointer;
+  transition: opacity 200ms ease-out;
+}
+header::after{
+  content: "";
+  background: var(--main);
+  width: 10.5ch;
+  height: 5px;
+  position: absolute;
+  left: 4rem;
+  display: block;
+  scale: 0 1;
+  transition: scale 500ms ease-out;
+  transform-origin: right;
+}
+.name:hover header::after{
+  scale: 1 1;
+  transform-origin: left;
+}
+
+/*Container*/
+.container{
+  background-color: white;
+  margin: 2rem 15% 2rem 15%;
+  padding: 2rem 3rem 2rem 3rem;
+  border-radius: 5rem;
+  box-shadow: 3px 3px 8px var(--mainShadow);
+}
+.img{
+  background-image: var(--imageURL);
+  background-position: var(--backgroundPosition);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  aspect-ratio: 2.25;
+  border-radius: 2rem;
+}
+h1{
+  margin: 2rem 0rem 1rem 0rem;
+  font-size: 3rem;
+  font-family: "Young Serif", system-ui;
+  font-weight: 400;
+}
+.prepInfo{
+  margin: 2rem 1rem 2rem 1rem;
+  background: var(--accentLight);
+  padding: 2rem;
+  border-radius: 2rem;
+}
+.prepInfo h3{
+  font-family: "Young Serif", system-ui;
+  font-weight: 400;
+  color: var(--accent);
+  margin-bottom: .5rem;
+}
+.prepInfo ul li{
+  padding-block: .5rem;
+  margin-left: 3rem;
+}
+.space{
+  padding-left: 2rem;
+}
+h2{
+  margin: 2rem 0rem 1rem 0rem;
+  font-size: 2rem;
+  font-family: "Young Serif", system-ui;
+  font-weight: 400;
+  color: var(--main);
+}
+h4{
+  margin: 0rem 0rem 0rem 2rem;
+  font-size: 1.25rem;
+  font-family: "Young Serif", system-ui;
+  color: var(--main);
+}
+li, p{
+  font-size: 1.25rem;
+}
+.equip ul{
+  margin-bottom: 1rem;
+}
+.equip ul li{
+  padding-block: .25rem;
+  margin-left: 5rem;
+}
+.ingred ul{
+  margin-bottom: 1rem;
+}
+.ingred ul li{
+  padding-block: .25rem;
+  margin-left: 5rem;
+}
+.instruct ol{
+  margin-bottom: 2rem;
+}
+.instruct ol li{
+  padding-block: .25rem;
+  margin-left: 3rem;
+}
+footer{
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--main);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+
+@media(max-width: 800px) {
+  .container{
+    margin: 1.5rem 1rem .5rem 1rem;
+    padding: .75rem 1.5rem .75rem 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 0;
+  }
+  .name{
+    gap: .5rem;
+  }
+  header{
+    font-size: 1.5rem;
+  }
+  ion-icon{
+    font-size: 2rem;
+  }
+  
+  header::after{
+    left: 3rem;
+  }
+  .img{
+    width: 100%;
+    aspect-ratio: 1.5;
+    margin-top: .25rem;
+    background-position: 0rem 0rem;
+    border-radius: .5rem;
+    outline: 4px solid var(--main);
+    
+  }
+  h1{
+    font-size: 2rem;
+    text-align: center;
+    margin: 1rem 0rem 1rem 0rem;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .prepInfo{
+    margin: 1rem 0rem 1rem 0rem;
+    padding: 1.5rem;
+    border-radius: 2rem;
+  }
+  .prepInfo h3{
+    font-family: "Young Serif", system-ui;
+    font-weight: 400;
+    margin-bottom: .25rem;
+    text-decoration: underline;
+    font-size: 1.4rem;
+  }
+  .prepInfo ul li{
+    padding-block: .5rem;
+    margin-left: 1rem;
+    font-size: 1.25rem;
+  }
+  .space{
+    padding-left: .25rem;
+  }
+  h2{
+    font-size: 1.75rem;
+    font-weight: 800;
+    text-decoration: underline;
+  }
+  h4{
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-left: .75rem
+  }
+  p{
+    font-size: 1.5rem;
+  }
+  .ingred ul li, .equip ul li{
+    padding-block: .1rem;
+    margin-left: 3rem;
+    font-size: 1.5rem;
+  }
+  .instruct ol li{
+    padding-block: .1rem;
+    font-size: 1.5rem;
+    margin-left: 3rem;
+  }
+  hr{
+    margin-top: 2rem;
+  }
+  footer{
+    font-size: 1rem;
+    margin-block: 1.5rem;
+  }
+}

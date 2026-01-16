@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+/*Set up*/
+:root {
+  --body: hsl(16, 0%, 83%);
+  --main:	hsl(16, 0%, 46%);
+  --mainShadow: hsl(16, 0%, 56%);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", system-ui;
+}
+.color{
+  color: var(--main);
+  font-weight: 600;
+}
+body{
+  background-color: var(--body);
+}
+
+/*Top bar*/
+.bar{
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  padding: .5rem;
+  position: sticky;
+  top: 0;
+  outline: 5px solid var(--main);
+  z-index: 1;
+}
+.name{
+  display: flex;
+  gap: 1rem;
+}
+header{
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--main);
+}
+ion-icon{
+  font-size: 2.5rem;
+  color: var(--main);
+  transition: opacity 200ms ease-out;
+}
+.bar ion-icon:hover{
+  opacity: 0.6;
+  cursor: pointer;
+  transition: opacity 200ms ease-out;
+}
+.name:hover ion-icon, .name:hover header{
+  color: var(--main);
+  opacity: .7;
+  cursor: pointer;
+  transition: opacity 200ms ease-out;
+}
+header::after{
+  content: "";
+  background: var(--main);
+  width: 10.5ch;
+  height: 5px;
+  position: absolute;
+  left: 4rem;
+  display: block;
+  scale: 0 1;
+  transition: scale 500ms ease-out;
+  transform-origin: right;
+}
+.name:hover header::after{
+  scale: 1 1;
+  transform-origin: left;
+}
+
+
+
+/*Container*/
+.container{
+  background-color: white;
+  margin: 2rem 5% 2rem 5%;
+  padding: 0rem 3rem 2rem 3rem;
+  border-radius: 5rem;
+  box-shadow: 3px 3px 8px var(--mainShadow);
+}
+.container .divs{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 2rem;
+}
+.img{
+  background-image: url('https://butterwithasideofbread.com/wp-content/uploads/2020/02/Braided-Sweet-Bread.IMG_5721-2.jpg');
+  background-position: 0rem -4rem;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  aspect-ratio: 2.25;
+  border-radius: 2rem;
+}
+h1{
+  padding-top: 2rem;
+  text-align: center;
+  margin: 2rem 0rem 1rem 0rem;
+  font-size: 2.5rem;
+  font-family: "Young Serif", system-ui;
+  font-weight: 400;
+}
+.item a{
+  text-decoration: none;
+  color: black;
+}
+
+.item{
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 3px 3px 8px var(--mainShadow);
+  transition: all 500ms ease-out;
+}
+.item:hover{
+  scale: 1.05;
+  box-shadow: 3px 3px 8px black;
+  outline: 2px solid black;
+  transition: all 800ms ease-out;
+}
+.item div{
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  aspect-ratio: 2;
+}
+.item h2{
+  padding: 1.5rem;
+  color: #333333;
+  font-size: 1.5rem;
+}
+
+/*Kitchen page images*/
+.divs .cinnamon div{
+  background-image: url('https://www.thespruceeats.com/thmb/MzNpzShEchP_I0e97pLmpmOvanY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/quick-cinnamon-rolls-3053776-81543bd7548c4b7fa95b8c51aaec316d.jpg');
+}
+.divs .lemonade div{
+  background-image: url('https://static.vecteezy.com/system/resources/previews/033/082/134/non_2x/lemonade-with-ice-and-lemon-slices-on-wooden-table-on-natural-background-quench-your-thirst-with-a-revitalizing-lemon-ice-refresher-a-perfect-summer-drink-in-a-tall-glass-ai-generated-free-photo.jpg');
+  background-position: 0 -1.75rem;
+}
+.divs .cookies div{
+  background-image: url('https://blog.evolv.ai/hubfs/Blog%20Images/Featured%20Image/Improve-the-start-of-the-customer-journey-without-cookies_featured.jpg');
+}
+.divs .muffin div{
+  background-image: url('https://st2.depositphotos.com/4278641/8069/i/450/depositphotos_80699398-stock-photo-tasty-blueberry-muffins.jpg');
+}
+.divs .sweet div{
+  background-image: url('https://butterwithasideofbread.com/wp-content/uploads/2020/02/Braided-Sweet-Bread.IMG_5721-2.jpg');
+}
+.divs .teriyaki div{
+  background-image: url('https://aplantifulpath.com/wp-content/uploads/2023/03/teriyaki-sauce-square-1024x1024.jpg');
+  background-position: 0 -1.8rem;
+}
+.divs .pretzel div{
+  background-image: url('https://www.modernhoney.com/wp-content/uploads/2020/05/Homemade-Soft-Pretzel-Bites-5-scaled.jpg');
+}
+.divs .lamingtons div{
+  background-image: url('https://www.thespruceeats.com/thmb/izFpGQ62Wiv6fmIJkXVtNNgAUnk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SES-lamington-cake-recipe-256086-b7ee6d18303c423db87bf0752419de02.jpg');
+}
+.divs .pizza div{
+  background-image: url('https://media.istockphoto.com/id/521403691/photo/hot-homemade-pepperoni-pizza.jpg?s=612x612&w=0&k=20&c=PaISuuHcJWTEVoDKNnxaHy7L2BTUkyYZ06hYgzXmTbo=');
+}
+.divs .blinchiki div{
+  background-image: url('https://media.istockphoto.com/id/1360129626/photo/stack-of-freshly-baked-pancakes-with-butter-honey-and-jam.jpg?s=612x612&w=0&k=20&c=Z06RJigxyFpw_mNbFY8Y9GSBx85niBjoi7yjRLWek9I=');
+}
+.divs .rice div{
+  background-image: url('https://media.istockphoto.com/id/1166470729/photo/rice-crispy-treats.jpg?s=612x612&w=0&k=20&c=EFIa3MHfBAvbX6Eis1ABumosrr2ecVEnTJHQ-CTwc5U=');
+}
+.divs .sufganiyot div{
+  background-image: url('https://richanddelish.com/wp-content/uploads/2022/02/sufganiyot-jelly-filled-donuts-2.jpg');
+}
+
+footer{
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--main);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+@media(max-width: 1500px) {
+  .container{
+    margin: 1.5rem 5% 2rem 5%;
+    padding: 0;
+    box-shadow: 0 0 0;
+    border-radius: 1.5rem;
+  }
+  .container .divs{
+    padding: 0 1.5rem 1.5rem 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  h1{
+    padding-top: 1rem;
+  }
+  h2{
+    font-size: 1.5rem;
+  }
+  .item div{
+    background-position: center;
+  }
+  .teriyaki div{
+    background-position: 0 -2rem;
+  }
+}
+
+@media(max-width: 800px) {
+  .container{
+    margin: 1.5rem 1rem .5rem 1rem;
+    padding: 0;
+    box-shadow: 0 0 0;
+    border-radius: 1.5rem;
+  }
+  .container .divs{
+    padding: 0 1.5rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .name{
+    gap: .5rem;
+  }
+  header{
+    font-size: 1.5rem;
+  }
+  ion-icon{
+    font-size: 2rem;
+  }
+  h1{
+    padding-top: 2rem;
+    font-size: 2rem;
+    text-decoration: underline;
+  }
+  h3{
+    font-size: 1.5rem;
+  }
+  footer{
+      font-size: 1rem;
+      margin-block: 1.5rem;
+  }
+}
